@@ -10,15 +10,27 @@ SOURCE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
-for cmd in git rsync python; do
+for cmd in git rsync; do
   if ! command -v "$cmd" >/dev/null 2>&1; then
     printf 'Required command missing: %s\n' "$cmd" >&2
     exit 1
   fi
 done
 
-python "$SOURCE/scripts/check_catalog.py"
-(cd "$SOURCE" && python -m unittest discover -s tests -v)
+PYTHON_BIN="${DABOOK_PYTHON:-}"
+if [[ -z "$PYTHON_BIN" ]]; then
+  if command -v python3 >/dev/null 2>&1; then
+    PYTHON_BIN=python3
+  elif command -v python >/dev/null 2>&1; then
+    PYTHON_BIN=python
+  else
+    printf 'Required executable missing: Python 3\n' >&2
+    exit 1
+  fi
+fi
+
+"$PYTHON_BIN" "$SOURCE/scripts/check_catalog.py"
+(cd "$SOURCE" && "$PYTHON_BIN" -m unittest discover -s tests -v)
 
 git clone "https://github.com/$REPO.git" "$WORK/remote"
 git -C "$WORK/remote" switch "$BASE"

@@ -41,6 +41,21 @@ python scripts/check_catalog.py
 These tests check finite-field identities exhaustively over small prime fields
 and audit metadata links. They are **not** replacements for a proof.
 
+## Publishing to the existing GitHub repository
+
+The archive is a **local Git repository** with commit history. Publication in
+this environment was blocked by a GitHub integration permission error (HTTP
+403), so no remote push is claimed. With an authenticated local Git CLI, use:
+
+```bash
+bash scripts/publish_to_github.sh
+```
+
+This clones `zitterbewegung/dabook`, overlays these files on a *new review
+branch*, retains unrelated files and the existing license, pushes that branch,
+and offers a draft pull request when `gh` is installed. It does not update
+`main` or force-push. The script requires `git`, `rsync`, and Python 3.
+
 ## Scope and coverage limitation
 
 The accessible materials for this edition are the uploaded file
