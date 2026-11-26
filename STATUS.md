@@ -1,4 +1,4 @@
-# Status dashboard — 2026-11-25
+# Status dashboard — 2026-11-26
 
 **Definitions.** `PROVED` means a self-contained written proof appears in this
 edition and was checked algebraically and/or by small-field tests.
@@ -32,3 +32,8 @@ fixed-degree variants; status depends on the cited corpus and its Lean audit,
 not on independent verification performed by this repository. The older
 `erdosproblems.com` page still displayed an open label in the inspected material.
 See `reports/PRIOR_ART.md` and F002.
+
+**Source update (November 26).** The August 14 central findings report is
+now preserved verbatim in `sources/`, with its final section visibly
+truncated. Its `PROVED` labels do not supersede this repository’s
+independent-proof requirements. See `sources/SOURCE_MAP.md`.

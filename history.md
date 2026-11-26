@@ -3,6 +3,14 @@
 Versions are append-only in principle: when a theorem is corrected or
 withdrawn, retain the historical version and link a correction or counterexample.
 
+## 2026-11-26 — original central findings report added
+
+- Archived the user-supplied August 14, 2026 central findings report
+  verbatim in `sources/`. Its supplied copy is truncated in section 19.8.
+- Updated the source map and coverage statement; report-level proof
+  claims remain subject to independent proof audit. No numerical or
+  mathematical status was promoted based solely on the report.
+
 ## 2026-11-25 — initial source-limited archive
 
 - Built the eight-family catalogue, manuscript map, machine-readable ledger,

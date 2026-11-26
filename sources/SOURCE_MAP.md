@@ -5,6 +5,13 @@
 - `sources/Nondegenerate Collinear Triples.txt` — verbatim currently uploaded
   daBook note. It gives the shifted-hyperbola reduction and several **proposed**
   bounds. Its proposed third-moment bound fails in full generality (PS-005).
+- [`daBook — Central Findings Report` (August 14, 2026)](daBook-Central-Findings-Report-2026-08-14.md) —
+  the full supplied text as received on November 26, 2026. It ends
+  in the middle of a question in section 19.8 and may omit subsequent
+  sections. It identifies a broader set of historical claims than the
+  initial catalogue, but its `PROVED` labels are **reports of prior
+  project status**, not independent mathematical verification; any
+  conflict is documented in the local claim ledger/audit.
 - The visible summaries/excerpts for the following daBook chat titles. These
   are **not full transcripts**, so the precise internal proofs often remain
   unverified. Titles and date stamps are reproduced only as available.

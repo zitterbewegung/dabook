@@ -24,7 +24,7 @@ from the inclusion of a research note here.
 - [families/](families/) — every known research-family ledger, including unresolved work.
 - [metadata/claims.json](metadata/claims.json) — machine-readable claim status and provenance.
 - [lean/](lean/) — formalization inventory; *no completed Lean formalizations are asserted*.
-- [sources/](sources/) — source map and a verbatim uploaded research note.
+- [sources/](sources/) — source map, a verbatim research note, and the August 14, 2026 central findings report (partial text).
 - [reports/PRIOR_ART.md](reports/PRIOR_ART.md) — literature check and novelty cautions.
 - [reasoning_traces/](reasoning_traces/) — public-facing summaries of proof ideas, not raw private reasoning.
 - [history.md](history.md) — dated changes and corrections.
@@ -44,13 +44,18 @@ and audit metadata links. They are **not** replacements for a proof.
 ## Scope and coverage limitation
 
 The accessible materials for this edition are the uploaded file
-`Nondegenerate Collinear Triples.txt`, the available daBook project-conversation
-summaries and excerpts, and the publicly accessible prior art listed in
+`Nondegenerate Collinear Triples.txt`, the August 14, 2026
+`daBook — Central Findings Report` (verbatim, ending mid-sentence in §19.8),
+the available project-conversation summaries and excerpts, and the publicly
+accessible prior art listed in
 `reports/PRIOR_ART.md`. Full transcripts and many prior papers/certificates were
 not directly accessible. This is therefore a **source-limited initial catalogue**,
 not a representation that every theorem ever discussed has been recovered.
 Missing statements are recorded explicitly, never reconstructed from memory.
-See [sources/SOURCE_MAP.md](sources/SOURCE_MAP.md).
+See [sources/SOURCE_MAP.md](sources/SOURCE_MAP.md). The central report is an
+authoritative snapshot of what the project *reported*, not a verification
+certificate. Report-level labels such as `PROVED` refer to earlier chat
+assertions unless this archive has an independent proof.
 
 ## Independent verification and citations
 
