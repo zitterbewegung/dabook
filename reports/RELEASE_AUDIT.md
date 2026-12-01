@@ -77,3 +77,9 @@ write permission remains unverified. No credentials were printed or copied.
 No push or PR creation was attempted: the user's global instruction requires
 separate authorization after presenting the completed draft. Authentication must
 also be repaired before API verification and PR creation can succeed.
+
+Final remote read-back attempt: `git ls-remote --heads origin` failed with
+`Could not resolve host: github.com`. Earlier clone and remote enumeration
+succeeded; network/DNS access is currently also a blocker. The local working
+tree is clean and main plus all four archive commits are verified ancestors.
+The release contains 81 tracked files. No remote release branch or PR is claimed.
