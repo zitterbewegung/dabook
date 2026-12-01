@@ -1,0 +1,180 @@
+{
+  "zip_sha256": "243dfd331d1d2d5f566fec511f9948932ca63656008c2ce399e3441f968b2676",
+  "files": [
+    {
+      "archive_path": ".gitignore",
+      "preserved_path": "sources/archive-2026-11-26/.gitignore",
+      "sha256": "9c6b45b0f674c5421025b875b4931338492c60792d65596bd1821a7e694882d5"
+    },
+    {
+      "archive_path": "AGENTS.md",
+      "preserved_path": "sources/archive-2026-11-26/AGENTS.md",
+      "sha256": "f7cd9f0a1e0416e8023c91d0c79a40997ad8113d95167f6570f942def93bffe5"
+    },
+    {
+      "archive_path": "CONTENTS.md",
+      "preserved_path": "sources/archive-2026-11-26/CONTENTS.md",
+      "sha256": "6df453f23709c69aa9fa40feb9904e6c976f3b1c338e803c26866d983c6ee1be"
+    },
+    {
+      "archive_path": "CONTRIBUTING.md",
+      "preserved_path": "sources/archive-2026-11-26/CONTRIBUTING.md",
+      "sha256": "831679de554c7873291449740fbb3fe5fc9673e5078ed035d83a1f7f7d09a871"
+    },
+    {
+      "archive_path": "LICENSE-INFO.md",
+      "preserved_path": "sources/archive-2026-11-26/LICENSE-INFO.md",
+      "sha256": "afcbc4f59e652522e7b494247f16947f0a5949ccad5c2e96c559033299042750"
+    },
+    {
+      "archive_path": "README.md",
+      "preserved_path": "sources/archive-2026-11-26/README.md",
+      "sha256": "92d9743d0403d398d6282ecc2d3c40df5163b5357ef06b36ebe45887c3d5e55e"
+    },
+    {
+      "archive_path": "STATUS.md",
+      "preserved_path": "sources/archive-2026-11-26/STATUS.md",
+      "sha256": "fd1d7bb208df9e1ec3f7e1aa8aa8956826b979fff131e216fc23e2b77556aad7"
+    },
+    {
+      "archive_path": "families/F001-projected-segre/README.md",
+      "preserved_path": "sources/archive-2026-11-26/families/F001-projected-segre/README.md",
+      "sha256": "63dcac21eb48961a3f592c139f31b49d7fb6c71d305a06b13584f82084f4676f"
+    },
+    {
+      "archive_path": "families/F002-convex-bisectors/README.md",
+      "preserved_path": "sources/archive-2026-11-26/families/F002-convex-bisectors/README.md",
+      "sha256": "9ba1b97594ecbac7c23ff78d6e4a3b20c16b4f43dee4732d3e8ee0815d2f1191"
+    },
+    {
+      "archive_path": "families/F003-erdos-1061-divisor/README.md",
+      "preserved_path": "sources/archive-2026-11-26/families/F003-erdos-1061-divisor/README.md",
+      "sha256": "d971f1be368d7f369862fa2ab1c1c5788b2b3ee9d4b00e9433204743205d9ce1"
+    },
+    {
+      "archive_path": "families/F004-erdos-886-divisor-window/README.md",
+      "preserved_path": "sources/archive-2026-11-26/families/F004-erdos-886-divisor-window/README.md",
+      "sha256": "db475d524272c8441b55b0501e159d5bd75bbfe57914ee89df47993184b82cf5"
+    },
+    {
+      "archive_path": "families/F005-erdos-1/README.md",
+      "preserved_path": "sources/archive-2026-11-26/families/F005-erdos-1/README.md",
+      "sha256": "a80a8b5033d4d24f1d46e88173cf00221f672a9fed024ea2eba02c351c6ae0e1"
+    },
+    {
+      "archive_path": "families/F006-elliptic-ecdlp/README.md",
+      "preserved_path": "sources/archive-2026-11-26/families/F006-elliptic-ecdlp/README.md",
+      "sha256": "923477423fe07610893a777ab8beb73d29df34e85a88476ea3b9043427d39bc3"
+    },
+    {
+      "archive_path": "families/F007-finite-field-phases/README.md",
+      "preserved_path": "sources/archive-2026-11-26/families/F007-finite-field-phases/README.md",
+      "sha256": "155d6f756d16aa6f299a9db161a32df41347d5e07d78592a8452cade481d4ec0"
+    },
+    {
+      "archive_path": "families/F008-ulam-primes/README.md",
+      "preserved_path": "sources/archive-2026-11-26/families/F008-ulam-primes/README.md",
+      "sha256": "a3bbdd3ffc91d6cd238041091f72cb68d5d0e7c444deac8e80ae6f759759198c"
+    },
+    {
+      "archive_path": "history.md",
+      "preserved_path": "sources/archive-2026-11-26/history.md",
+      "sha256": "8e34d6354068552b5376b1fdc9dcaf9257ec8ae1a09e582d95dcefd6e7985243"
+    },
+    {
+      "archive_path": "lean/README.md",
+      "preserved_path": "sources/archive-2026-11-26/lean/README.md",
+      "sha256": "12e1939ad8da34a8f8be51c25a8a68672f0f3c57c59ffe5bec626df109e5c770"
+    },
+    {
+      "archive_path": "lean/formalization.yaml",
+      "preserved_path": "sources/archive-2026-11-26/lean/formalization.yaml",
+      "sha256": "5c554116522219b239e80d81ad3505304051ca3e15de9806cfb58eb932278a91"
+    },
+    {
+      "archive_path": "metadata/claims.json",
+      "preserved_path": "sources/archive-2026-11-26/metadata/claims.json",
+      "sha256": "88c2c43d3ca461952e75c1aa8b04da64149745561427d7fb5096a47dc152489c"
+    },
+    {
+      "archive_path": "metadata/families.json",
+      "preserved_path": "sources/archive-2026-11-26/metadata/families.json",
+      "sha256": "99be64c5804d7ded87bbfd7bf8c0a95b37d1dd2413be94135a4163490b45600c"
+    },
+    {
+      "archive_path": "overview.md",
+      "preserved_path": "sources/archive-2026-11-26/overview.md",
+      "sha256": "f32930af1213ef004d49eb2842bb77a8155d8bd1bdd13c4e518197cdc8cac898"
+    },
+    {
+      "archive_path": "preprints/F001-Projected-Segre-Shifted-Hyperbola/README.md",
+      "preserved_path": "sources/archive-2026-11-26/preprints/F001-Projected-Segre-Shifted-Hyperbola/README.md",
+      "sha256": "ba0b67b91c8e9172808fa94f4312f00a05259cb069654162752ba18bfe30b78d"
+    },
+    {
+      "archive_path": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+      "preserved_path": "sources/archive-2026-11-26/preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+      "sha256": "b1f13becb91842ef176fb5b9b46cfaf65124346015276406d2b87f28d85f2367"
+    },
+    {
+      "archive_path": "preprints/F002-Convex-Bisector-Counting/README.md",
+      "preserved_path": "sources/archive-2026-11-26/preprints/F002-Convex-Bisector-Counting/README.md",
+      "sha256": "42d81b9317abc969ca347079db79f469dcacde4ea68cc9b4472c170cc725641b"
+    },
+    {
+      "archive_path": "preprints/F002-Convex-Bisector-Counting/article.md",
+      "preserved_path": "sources/archive-2026-11-26/preprints/F002-Convex-Bisector-Counting/article.md",
+      "sha256": "4f994dbef9dc2bea766ea679e0d1ee79f78ec07a6c2b52b457776a123ee834c7"
+    },
+    {
+      "archive_path": "reasoning_traces/README.md",
+      "preserved_path": "sources/archive-2026-11-26/reasoning_traces/README.md",
+      "sha256": "cb9c29336e2c5cd424cead0be8ff4fb85612e6da63ba047be510025402474115"
+    },
+    {
+      "archive_path": "reasoning_traces/mathematical-route-map.md",
+      "preserved_path": "sources/archive-2026-11-26/reasoning_traces/mathematical-route-map.md",
+      "sha256": "1323a66f4b96801cd7734dd95b05e0c5225a2a0ec2011b3948c43bb2bf1fccc7"
+    },
+    {
+      "archive_path": "reports/AUDIT.md",
+      "preserved_path": "sources/archive-2026-11-26/reports/AUDIT.md",
+      "sha256": "eb7170e6f46c8015944d933812768aceea2ca373f5b8af97e751691f3366d93d"
+    },
+    {
+      "archive_path": "reports/PRIOR_ART.md",
+      "preserved_path": "sources/archive-2026-11-26/reports/PRIOR_ART.md",
+      "sha256": "203e77b93cf22b526c7d3683b4865c9de09f27690a1925835b0561866c90e8c1"
+    },
+    {
+      "archive_path": "scripts/check_catalog.py",
+      "preserved_path": "sources/archive-2026-11-26/scripts/check_catalog.py",
+      "sha256": "698fbad41884f505e4dc33ea063f85e4ad9afae8a0e2e38d2b6d81f5f77cd787"
+    },
+    {
+      "archive_path": "scripts/publish_to_github.sh",
+      "preserved_path": "sources/archive-2026-11-26/scripts/publish_to_github.sh",
+      "sha256": "5caffcac3142f7ea2388e4c99e0ea7f3caaab42ae05aa4c4895e7bb52bf5d851"
+    },
+    {
+      "archive_path": "sources/Nondegenerate Collinear Triples.txt",
+      "preserved_path": "sources/archive-2026-11-26/sources/Nondegenerate Collinear Triples.txt",
+      "sha256": "85061189479128060c485e99cd80976d51dd0223ef836ce774b61d6c044f1478"
+    },
+    {
+      "archive_path": "sources/SOURCE_MAP.md",
+      "preserved_path": "sources/archive-2026-11-26/sources/SOURCE_MAP.md",
+      "sha256": "b06ed2b29c2623b14da36da12408d1d7dff4913cf0f20fef78647241520ab569"
+    },
+    {
+      "archive_path": "sources/daBook-Central-Findings-Report-2026-08-14.md",
+      "preserved_path": "sources/archive-2026-11-26/sources/daBook-Central-Findings-Report-2026-08-14.md",
+      "sha256": "add4deba6284ab05248c29f1069a7ce9fd92df803882c6cfe734502c3c01a02e"
+    },
+    {
+      "archive_path": "tests/test_projected_segre.py",
+      "preserved_path": "sources/archive-2026-11-26/tests/test_projected_segre.py",
+      "sha256": "fc4aa31b670dcfed49d62653e8c0339ed8b87d09280d744898f2e484139ac764"
+    }
+  ]
+}
