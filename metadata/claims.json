@@ -1,0 +1,1183 @@
+[
+  {
+    "id": "PS-001",
+    "family": "F001",
+    "status": "PROVED",
+    "title": "Unordered-fiber injectivity",
+    "file": "families/F001-projected-segre/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-001",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "PS-002",
+    "family": "F001",
+    "status": "PROVED",
+    "title": "Exact line fibers with diagonals and verticals",
+    "file": "families/F001-projected-segre/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "PS-001"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-002",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "PS-003",
+    "family": "F001",
+    "status": "PROVED",
+    "title": "Shifted-hyperbola exact second moment",
+    "file": "families/F001-projected-segre/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "PS-001"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-003",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "PS-004",
+    "family": "F001",
+    "status": "PROVED",
+    "title": "Corrected collinear-triple sum",
+    "file": "families/F001-projected-segre/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "PS-002"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-004",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "PS-005",
+    "family": "F001",
+    "status": "DISPROVED",
+    "title": "Unqualified third-moment conjecture fails",
+    "file": "families/F001-projected-segre/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "FAILED_DISPROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-005",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "PS-006",
+    "family": "F001",
+    "status": "OPEN_GAP",
+    "title": "Sharp corrected third moment",
+    "file": "families/F001-projected-segre/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F001-projected-segre/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F001-projected-segre/README.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "PS-007",
+    "family": "F001",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Structured Mobius conjugation",
+    "file": "families/F001-projected-segre/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F001-projected-segre/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F001-projected-segre/README.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "PS-008",
+    "family": "F001",
+    "status": "OPEN_GAP",
+    "title": "Uniform PGL2 slice summation",
+    "file": "families/F001-projected-segre/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F001-projected-segre/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F001-projected-segre/README.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "PS-009",
+    "family": "F001",
+    "status": "OPEN_GAP",
+    "title": "Explicit power-saving three-point line estimate",
+    "file": "families/F001-projected-segre/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F001-projected-segre/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F001-projected-segre/README.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "PS-010",
+    "family": "F001",
+    "status": "PROVED",
+    "title": "Plane-section factorization",
+    "file": "families/F001-projected-segre/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "proof": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "PS-002"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "proof_location_note": "Theorem section PS-010",
+    "definitions_ref": "preprints/F001-Projected-Segre-Shifted-Hyperbola/article.md",
+    "limitations_ref": "families/F001-projected-segre/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F001-projected-segre/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "CV-001",
+    "family": "F002",
+    "status": "PROVED",
+    "title": "Bisector crosses both boundary arcs",
+    "file": "families/F002-convex-bisectors/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "proof": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "proof_location_note": "Theorem section CV-001",
+    "definitions_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "CV-002",
+    "family": "F002",
+    "status": "PROVED",
+    "title": "Gap-target injection and kA ≤ B",
+    "file": "families/F002-convex-bisectors/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "proof": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "CV-001"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "proof_location_note": "Theorem section CV-002",
+    "definitions_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "CV-003",
+    "family": "F002",
+    "status": "PROVED",
+    "title": "Cycle product obstruction",
+    "file": "families/F002-convex-bisectors/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "proof": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "legacy_status": "PROVED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": [
+      "CV-002"
+    ],
+    "dependency_note": "Local proof dependencies only; elementary background is in manuscript.",
+    "statement_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "proof_location_note": "Theorem section CV-003",
+    "definitions_ref": "preprints/F002-Convex-Bisector-Counting/article.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Written proof inspected; no formal verification.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "CV-004",
+    "family": "F002",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Closed marked correspondence",
+    "file": "families/F002-convex-bisectors/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F002-convex-bisectors/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F002-convex-bisectors/README.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "CV-005",
+    "family": "F002",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Four-curvature separator",
+    "file": "families/F002-convex-bisectors/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F002-convex-bisectors/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F002-convex-bisectors/README.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "CV-006",
+    "family": "F002",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Unbounded local two-circle construction",
+    "file": "families/F002-convex-bisectors/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F002-convex-bisectors/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F002-convex-bisectors/README.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "CV-007",
+    "family": "F002",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Kruer-Kohlmeyer-Price 2026 reported disproof",
+    "file": "families/F002-convex-bisectors/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "EXTERNAL_RESULT",
+    "attribution": "external literature report",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F002-convex-bisectors/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F002-convex-bisectors/README.md",
+    "limitations_ref": "families/F002-convex-bisectors/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F002-convex-bisectors/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "DV-001",
+    "family": "F003",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Log moment S_k(H) bound",
+    "file": "families/F003-erdos-1061-divisor/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "DV-002",
+    "family": "F003",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Fermat-prime ratio classification",
+    "file": "families/F003-erdos-1061-divisor/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "DV-003",
+    "family": "F003",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Mersenne-prime ratio classification",
+    "file": "families/F003-erdos-1061-divisor/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "DV-004",
+    "family": "F003",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Ratio 1:8 classification",
+    "file": "families/F003-erdos-1061-divisor/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "DV-005",
+    "family": "F003",
+    "status": "COMPUTATIONAL_EVIDENCE",
+    "title": "Reported local-core seeds",
+    "file": "families/F003-erdos-1061-divisor/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "COMPUTATIONAL_EVIDENCE",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Reported seed values only. Scripts, predicate definitions and certificates unavailable; not reproduced.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "DV-006",
+    "family": "F003",
+    "status": "OPEN_GAP",
+    "title": "Opposite-sign coefficient energy",
+    "file": "families/F003-erdos-1061-divisor/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "DV-007",
+    "family": "F003",
+    "status": "OPEN_GAP",
+    "title": "Erdos 1061 asymptotic",
+    "file": "families/F003-erdos-1061-divisor/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F003-erdos-1061-divisor/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F003-erdos-1061-divisor/README.md",
+    "limitations_ref": "families/F003-erdos-1061-divisor/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F003-erdos-1061-divisor/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "WM-001",
+    "family": "F004",
+    "status": "OPEN_GAP",
+    "title": "Erdos 886 open exponent range",
+    "file": "families/F004-erdos-886-divisor-window/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "limitations_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F004-erdos-886-divisor-window/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "WM-002",
+    "family": "F004",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Erdos-Rosenfeld quarter-power bound",
+    "file": "families/F004-erdos-886-divisor-window/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "EXTERNAL_RESULT",
+    "attribution": "external literature report",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "limitations_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F004-erdos-886-divisor-window/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "WM-003",
+    "family": "F004",
+    "status": "OPEN_GAP",
+    "title": "Sieve-lcm antichain",
+    "file": "families/F004-erdos-886-divisor-window/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "limitations_ref": "families/F004-erdos-886-divisor-window/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F004-erdos-886-divisor-window/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "ED1-001",
+    "family": "F005",
+    "status": "OPEN_GAP",
+    "title": "Erdos problem 1 target",
+    "file": "families/F005-erdos-1/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F005-erdos-1/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F005-erdos-1/README.md",
+    "limitations_ref": "families/F005-erdos-1/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F005-erdos-1/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "ED1-002",
+    "family": "F005",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Negative result or standalone lemmas",
+    "file": "families/F005-erdos-1/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F005-erdos-1/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F005-erdos-1/README.md",
+    "limitations_ref": "families/F005-erdos-1/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F005-erdos-1/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "EC-001",
+    "family": "F006",
+    "status": "OPEN_GAP",
+    "title": "Ordinary box Coppersmith",
+    "file": "families/F006-elliptic-ecdlp/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F006-elliptic-ecdlp/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F006-elliptic-ecdlp/README.md",
+    "limitations_ref": "families/F006-elliptic-ecdlp/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F006-elliptic-ecdlp/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "EC-002",
+    "family": "F006",
+    "status": "OPEN_GAP",
+    "title": "Finite-cover Coppersmith",
+    "file": "families/F006-elliptic-ecdlp/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F006-elliptic-ecdlp/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F006-elliptic-ecdlp/README.md",
+    "limitations_ref": "families/F006-elliptic-ecdlp/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F006-elliptic-ecdlp/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "EC-003",
+    "family": "F006",
+    "status": "OPEN_GAP",
+    "title": "FP-TC6 FP-TRI 1J-DEAMP",
+    "file": "families/F006-elliptic-ecdlp/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F006-elliptic-ecdlp/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F006-elliptic-ecdlp/README.md",
+    "limitations_ref": "families/F006-elliptic-ecdlp/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F006-elliptic-ecdlp/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "EC-004",
+    "family": "F006",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Elliptic-energy identities and decomposition oracle",
+    "file": "families/F006-elliptic-ecdlp/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F006-elliptic-ecdlp/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F006-elliptic-ecdlp/README.md",
+    "limitations_ref": "families/F006-elliptic-ecdlp/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F006-elliptic-ecdlp/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "FF-001",
+    "family": "F007",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "General split-quadric reduction",
+    "file": "families/F007-finite-field-phases/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "FF-002",
+    "family": "F007",
+    "status": "CONJECTURE",
+    "title": "Branch-contact classification",
+    "file": "families/F007-finite-field-phases/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "CONJECTURE",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "FF-003",
+    "family": "F007",
+    "status": "CONJECTURE",
+    "title": "Mixed-Tate stratification",
+    "file": "families/F007-finite-field-phases/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "CONJECTURE",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "FF-004",
+    "family": "F007",
+    "status": "OPEN_GAP",
+    "title": "Fixed-K R2 energy formulas",
+    "file": "families/F007-finite-field-phases/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "FF-005",
+    "family": "F007",
+    "status": "OPEN_GAP",
+    "title": "U-Fourier reciprocal interval spectrum",
+    "file": "families/F007-finite-field-phases/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "FF-006",
+    "family": "F007",
+    "status": "REPORTED_UNVERIFIED",
+    "title": "Mobius energy equivalence",
+    "file": "families/F007-finite-field-phases/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "REPORTED_UNVERIFIED",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F007-finite-field-phases/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F007-finite-field-phases/README.md",
+    "limitations_ref": "families/F007-finite-field-phases/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F007-finite-field-phases/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  },
+  {
+    "id": "UL-001",
+    "family": "F008",
+    "status": "OPEN_GAP",
+    "title": "Infinite Ulam prime sequence",
+    "file": "families/F008-ulam-primes/README.md",
+    "source": "See sources/SOURCE_MAP.md and family ledger; direct proof where applicable.",
+    "legacy_status": "OPEN_GAP",
+    "attribution": "daBook project archive; no novelty assertion",
+    "dependencies": null,
+    "dependency_note": "Dependencies not fully recovered; null means unknown, not independent.",
+    "statement_ref": "families/F008-ulam-primes/README.md",
+    "proof_location_note": "No independently checked proof in this archive.",
+    "definitions_ref": "families/F008-ulam-primes/README.md",
+    "limitations_ref": "families/F008-ulam-primes/README.md",
+    "references_ref": "reports/PRIOR_ART.md",
+    "revision_history_ref": "history.md",
+    "verification_note": "Historical report, conjecture or gap; see family ledger for missing hypotheses and evidence.",
+    "source_refs": [
+      "sources/SOURCE_MAP.md",
+      "families/F008-ulam-primes/README.md"
+    ],
+    "revisions": [
+      {
+        "date": "2026-11-30",
+        "note": "Status vocabulary normalized; provenance and dependency completeness recorded."
+      }
+    ]
+  }
+]
