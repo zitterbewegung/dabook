@@ -76,3 +76,7 @@ README. Submit missing source transcripts, counterexamples, precise theorem
 statements, and formal proof files by pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 This repository is not affiliated with or endorsed by OpenAI's math repository.
+
+## Quandle research archive — December 4, 2026
+
+See [weekly report](reports/QUANDLE_WEEK_2026-12-04.md) and [source inventory](sources/quandle-2026-11-27--2026-12-04/README.md). No new verified proofs are asserted.

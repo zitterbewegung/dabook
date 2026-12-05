@@ -1,4 +1,4 @@
-# Status dashboard — 2026-11-30
+# Status dashboard — 2026-12-04
 
 `PROVED`: inspected complete written proof, subject to further review.
 `FORMALLY_VERIFIED`: checked formal proof (none in this release).
@@ -12,12 +12,12 @@
 |---|---:|
 | PROVED | 8 |
 | FORMALLY_VERIFIED | 0 |
-| REPORTED_UNVERIFIED | 14 |
+| REPORTED_UNVERIFIED | 67 |
 | CONDITIONAL | 0 |
 | COMPUTATIONAL_EVIDENCE | 1 |
-| CONJECTURE | 2 |
+| CONJECTURE | 3 |
 | DISPROVED | 1 |
-| OPEN_GAP | 14 |
+| OPEN_GAP | 22 |
 
 Legacy labels remain in metadata and the immutable source snapshot. External
 attribution is separate from verification. DV-005 is reported evidence without
@@ -53,3 +53,7 @@ See `reports/PRIOR_ART.md` and F002.
 now preserved verbatim in `sources/`, with its final section visibly
 truncated. Its `PROVED` labels do not supersede this repository’s
 independent-proof requirements. See `sources/SOURCE_MAP.md`.
+
+## Quandle research import (December 4)
+
+Six additional families F009–F014 and 62 reported/open claims. 117 originals published; 16 withheld. No proof promotion. See [weekly import report](reports/QUANDLE_WEEK_2026-12-04.md).
