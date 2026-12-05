@@ -3,6 +3,12 @@
 Versions are append-only in principle: when a theorem is corrected or
 withdrawn, retain the historical version and link a correction or counterexample.
 
+## 2026-12-04 — quandle research import
+
+- Added F009–F014 and 62 reported/open claims.
+- Indexed 133 original sources; 117 published and 16 withheld in private archive.
+- No mathematical or formal verification promotion.
+
 ## 2026-11-30 — initial research release preparation
 
 - Integrated archive history with the existing main; preserved original sources,

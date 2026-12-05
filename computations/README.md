@@ -17,3 +17,7 @@ They cannot be reproduced from this archive; the catalogue records this limit.
 Future computations must supply code, exact inputs, environment, commands,
 outputs, checksums, runtime bounds and the associated claim IDs. Keep certificates
 and failed runs, and distinguish reported outputs from runs actually reproduced.
+
+## Quandle historical computation inventory
+
+See [inventory](QUANDLE_INVENTORY_2026-12-04.md). No historical experiment replay is claimed.
